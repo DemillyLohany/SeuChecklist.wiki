@@ -3,8 +3,10 @@ A correta interpretação deste documento exige o conhecimento de algumas conven
 .1 Identificação dos Requisitos  
 Por convenção, os requisitos funcionais são identificados de acordo com o esquema abaixo:
 [RF<<número do requisito>>] 
+
 E os requisitos não funcionais:
 [RNF<<número do requisito>>]
+
 
 5.2 - Requisitos funcionais (casos de uso) 
 [RF01] O sistema deve permitir o cadastro de usuários, solicitando nome, e-mail e senha.
@@ -28,6 +30,7 @@ E os requisitos não funcionais:
 [RF10] O sistema deve disponibilizar um temporizador baseado no método Pomodoro, permitindo ao usuário iniciar e parar o tempo de foco.
 
 [RF11] O sistema deve exibir um relatório semanal contendo a quantidade de tarefas concluídas e não concluídas no período.
+
 
 5.2 - Requisitos não funcionais
 Segurança
