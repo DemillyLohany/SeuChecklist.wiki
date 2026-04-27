@@ -9,6 +9,7 @@ E os requisitos não funcionais:
 
 
 5.2 - Requisitos funcionais (casos de uso) 
+
 [RF01] O sistema deve permitir o cadastro de usuários, solicitando nome, e-mail e senha.
 
 [RF02] O sistema deve permitir que o usuário realize login utilizando e-mail e senha cadastrados.
@@ -33,7 +34,9 @@ E os requisitos não funcionais:
 
 
 5.2 - Requisitos não funcionais
+
 Segurança
+
 [RNF01] O sistema deve armazenar as senhas dos usuários utilizando função de hash, impedindo a recuperação da senha original.
 
 [RNF02] O sistema deve utilizar autenticação baseada em token para controlar o acesso às funcionalidades protegidas.
@@ -41,4 +44,5 @@ Segurança
 [RNF03] O sistema deve validar os dados inseridos pelos usuários, garantindo que campos obrigatórios sejam preenchidos e que o e-mail esteja em formato válido.
 
 Usabilidade
+
 [RNF04] O sistema deve permitir que o usuário execute as principais funcionalidades (cadastro, login e gerenciamento de tarefas) sem necessidade de instruções externas.
