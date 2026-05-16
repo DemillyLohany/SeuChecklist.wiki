@@ -1,13 +1,20 @@
-SeuChecklist - Gerenciador de tarefas
+# SeuChecklist - Gerenciador de tarefas
 
-Componentes: Camila Thaís Silva Medeiros, Demilly Lohany Gonçalves de Medeiros e Filipe Silva Souza Marcelino
+## Integrantes: Camila Thaís Silva Medeiros, Demilly Lohany Gonçalves de Medeiros e Filipe Silva Souza Marcelino
 
-Descrição: O projeto consiste em um sistema de gerenciamento de tarefas voltado ao contexto acadêmico. A aplicação tem como objetivo auxiliar na organização, acompanhamento e controle das atividades dos usuários, proporcionando uma visualização centralizada de suas responsabilidades. Além disso, o sistema permite o monitoramento do progresso das tarefas, contribuindo para uma melhor gestão do tempo e análise do cumprimento das atividades atribuídas.
+## Descrição:
+O sistema consiste em uma aplicação web para gerenciamento de tarefas e produtividade, desenvolvida com o objetivo de auxiliar os usuários na organização de suas atividades diárias. A plataforma permite o cadastro e acompanhamento de tarefas, controle de status, priorização por prazo e utilização de técnicas de foco, como o método Pomodoro, visando melhorar a produtividade e o gerenciamento do tempo.
 
-Tecnologia do Frontend: NextJS
+## Tecnologias Utilizadas:
+- Frontend: Next.js
+- Backend: FastAPI (Python)
+- ORM(Mapeamento Objeto-Relacional): SQLModel
+- Banco de Dados: SQLite
 
-Tecnologias do Backend (API REST): FastAPI (Python)
-
-Banco de Dados: SQLite
-
-ORM (Mapeamento Objeto-Relacional): SQLModel
+## Funcionalidades Principais
+- Cadastro e autenticação de usuários
+- Gerenciamento completo de tarefas (CRUD)
+- Controle automático de status das tarefas (pendente, concluída e atrasada)
+- Priorização de tarefas com base na data prevista
+- Temporizador Pomodoro para foco nas atividades
+- Relatório semanal de desempenho do usuário
