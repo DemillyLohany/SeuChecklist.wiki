@@ -7,7 +7,7 @@
 | Backend de login | Filipe Silva Souza Marcelino | até 05/06/2026 | Concluído |
 | Página de login (Frontend com NextJS)| Filipe Silva Souza Marcelino | até 25/06/2026 | --- |
 | Implementação de logout | Demilly Lohany Gonçalves de Medeiros | até 30/06/2026 | --- |
-| Implementação do delete de usuário | Demilly Lohany Gonçalves de Medeiros | até 30/06/2026 | Concluído |
+| Implementação de delete do usuário | Demilly Lohany Gonçalves de Medeiros | até 30/06/2026 | Concluído |
 | Backend do perfil de usuário | Demilly Lohany Gonçalves de Medeiros | até 10/07/2026 | Concluído |
 | Página do perfil do usuário (Frontend) | Filipe Silva Souza Marcelino | até 20/07/2026 | --- |
 | Sistema de validação de dados (Backend) | Camila Thaís Silva Medeiros | até 30/07/2026 | --- |
