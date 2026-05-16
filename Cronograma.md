@@ -2,12 +2,13 @@
 | :--- | :--- | :--- | :--- |
 | Definição das ferramentas e tecnologias utlizadas | Grupo | até 31/03/2026 | Concluído |
 | Protótipos de Telas (Canva) | Demilly Lohany Gonçalves de Medeiros | até 15/04/2026 | Em andamento |
-| Backend da página de cadastro | Camila Thaís Silva Medeiros | até 20/04/2026 | Concluído |
+| Backend de cadastro | Camila Thaís Silva Medeiros | até 20/04/2026 | Concluído |
 | Página de cadastro (Frontend com NextJS) | Camila Thaís Silva Medeiros | até 20/05/2026 | --- |
-| Backend da página de login | Filipe Silva Souza Marcelino | até 05/06/2026 | --- |
+| Backend de login | Filipe Silva Souza Marcelino | até 05/06/2026 | Concluído |
 | Página de login (Frontend com NextJS)| Filipe Silva Souza Marcelino | até 25/06/2026 | --- |
 | Implementação de logout | Demilly Lohany Gonçalves de Medeiros | até 30/06/2026 | --- |
-| Backend do perfil do usuário | Demilly Lohany Gonçalves de Medeiros | até 10/07/2026 | --- |
+| Implementação do delete de usuário | Demilly Lohany Gonçalves de Medeiros | até 30/06/2026 | Concluído |
+| Backend do perfil de usuário | Demilly Lohany Gonçalves de Medeiros | até 10/07/2026 | Concluído |
 | Página do perfil do usuário (Frontend) | Filipe Silva Souza Marcelino | até 20/07/2026 | --- |
 | Sistema de validação de dados (Backend) | Camila Thaís Silva Medeiros | até 30/07/2026 | --- |
 | Sistema de validação de dados (Frontend) | Demilly Lohany Gonçalves de Medeiros | até 30/07/2026 | --- |
