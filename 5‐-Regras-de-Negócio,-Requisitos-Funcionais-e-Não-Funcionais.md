@@ -22,16 +22,13 @@ E os requisitos não funcionais:
 
 [RF06] O sistema deve permitir que o usuário realize a manutenção de tarefas, incluindo criar, editar e excluir tarefas.
 
-[RF07] Cada tarefa deve possuir um nome, uma data prevista e uma data de conclusão.
+[RF07] O sistema deve definir automaticamente o status das tarefas como pendente, concluída ou atrasada, com base na data prevista para conclusão (prazo), na data atual e na existência de data de conclusão.
 
-[RF08] O sistema deve definir automaticamente o status das tarefas como pendente, concluída ou atrasada, com base na data prevista, na data atual e na existência de data de conclusão.
+[RF08] O sistema deve exibir as tarefas do usuário priorizando aquelas com maior urgência, com base na proximidade da data prevista.
 
-[RF09] O sistema deve exibir as tarefas do usuário priorizando aquelas com maior urgência, com base na proximidade da data prevista.
+[RF09] O sistema deve disponibilizar um temporizador baseado no método Pomodoro, permitindo ao usuário iniciar e parar o tempo de foco.
 
-[RF10] O sistema deve disponibilizar um temporizador baseado no método Pomodoro, permitindo ao usuário iniciar e parar o tempo de foco.
-
-[RF11] O sistema deve exibir um relatório semanal contendo a quantidade de tarefas concluídas e não concluídas no período.
-
+[RF10] O sistema deve exibir um relatório semanal contendo a quantidade de tarefas concluídas e não concluídas no período, além de um gráfico com o cumprimento das tarefas dentro do prazo.
 
 5.2 - Requisitos não funcionais
 
