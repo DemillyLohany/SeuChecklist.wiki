@@ -16,7 +16,7 @@ E os requisitos não funcionais:
 
 [RF03] O sistema deve permitir que o usuário autenticado realize logout.
 
-[RF04] O sistema deve permitir que o usuário edite suas informações pessoais, como nome e senha.
+[RF04] O sistema deve permitir que o usuário edite suas informações pessoais, como nome.
 
 [RF05] O sistema deve permitir que o usuário visualize suas tarefas cadastradas.
 
