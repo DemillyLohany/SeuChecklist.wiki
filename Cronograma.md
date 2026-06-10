@@ -29,3 +29,6 @@
 | [RF10] - Backend da página relatorial de análise do usuário | Demilly Lohany Gonçalves de Medeiros | até 20/11/2026 | --- |
 | [RF10] - Página de relatório (Frontend com NextJS) | Demilly Lohany Gonçalves de Medeiros | até 30/11/2026 | --- |
 | Testes finais e ajustes de usabilidade | Grupo | até 10/12/2026 | --- |
+
+
+Link dos requisitos: https://github.com/DemillyLohany/SeuChecklist/wiki/5%E2%80%90-Regras-de-Neg%C3%B3cio,-Requisitos-Funcionais-e-N%C3%A3o-Funcionais
