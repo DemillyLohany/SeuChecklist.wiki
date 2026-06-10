@@ -1,5 +1,6 @@
-5.1 - Convenções, termos e abreviações 
+## 5.1 - Convenções, termos e abreviações 
 A correta interpretação deste documento exige o conhecimento de algumas convenções e termos específicos, que são descritos a seguir. 
+
 .1 Identificação dos Requisitos  
 Por convenção, os requisitos funcionais são identificados de acordo com o esquema abaixo:
 [RF<<número do requisito>>] 
@@ -7,8 +8,7 @@ Por convenção, os requisitos funcionais são identificados de acordo com o esq
 E os requisitos não funcionais:
 [RNF<<número do requisito>>]
 
-
-5.2 - Requisitos funcionais (casos de uso) 
+## 5.2 - Requisitos funcionais (casos de uso) 
 
 [RF01] O sistema deve permitir o cadastro de usuários, solicitando nome, e-mail e senha.
 
@@ -30,7 +30,7 @@ E os requisitos não funcionais:
 
 [RF10] O sistema deve exibir um relatório semanal contendo a quantidade de tarefas concluídas e não concluídas no período, além de um gráfico com o cumprimento das tarefas dentro do prazo.
 
-5.2 - Requisitos não funcionais
+## 5.2 - Requisitos não funcionais
 
 Segurança
 
