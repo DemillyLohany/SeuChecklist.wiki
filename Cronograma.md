@@ -1,23 +1,23 @@
 | Tarefa | Responsável | Prazo | Status | 
 | :--- | :--- | :--- | :--- |
 | Definição das ferramentas e tecnologias utlizadas | Grupo | até 31/03/2026 | Concluído |
-| Protótipos de Telas (Canva) | Demilly Lohany Gonçalves de Medeiros | até 15/04/2026 | Em andamento |
+| Protótipos de Telas (Canva) | Demilly Lohany Gonçalves de Medeiros | até 15/04/2026 | Concluído |
 | [RF01] - Backend de cadastro | Camila Thaís Silva Medeiros | até 20/04/2026 | Concluído |
-| [RF01] - Página de cadastro (Frontend com NextJS) | Demilly Lohany Gonçalves de Medeiros | até 20/05/2026 | Em andamento |
+| [RF01] - Página de cadastro (Frontend com NextJS) | Demilly Lohany Gonçalves de Medeiros | até 20/05/2026 | Concluído |
 | [RF02] - Backend de login | Filipe Silva Souza Marcelino | até 05/06/2026 | Concluído |
-| [RF02] - Página de login (Frontend com NextJS)| Camila Thaís Silva Medeiros | até 25/06/2026 | --- |
-| [RF03] - Implementação de logout | Demilly Lohany Gonçalves de Medeiros | até 30/06/2026 | --- |
-| [RF11] - Implementação de delete do usuário | Demilly Lohany Gonçalves de Medeiros | até 30/06/2026 | Concluído |
-| [RF04] - Backend do perfil de usuário | Demilly Lohany Gonçalves de Medeiros | até 10/07/2026 | Concluído |
-| [RF04] - Página do perfil do usuário (Frontend) | Filipe Silva Souza Marcelino | até 20/07/2026 | --- |
-| [RNF03] - Sistema de validação de dados (Backend) | Camila Thaís Silva Medeiros | até 30/07/2026 | --- |
+| [RF02] - Página de login (Frontend com NextJS)| Demilly Lohany Gonçalves de Medeiros | até 25/06/2026 | Concluído |
+| [RF03] - Implementação de logout | Camila Thaís Silva Medeiros | até 30/06/2026 | --- |
+| [RF11] - Implementação de delete do usuário | Demilly Lohany Gonçalves de Medeiros | até 30/06/2026 | ---no sei--- |
+| [RF04] - Backend do perfil de usuário | Camila Thaís Silva Medeiros | até 10/07/2026 | Concluído |
+| [RF04] - Página do perfil do usuário (Frontend) | Camila Thaís Silva Medeiros | até 20/07/2026 | --- |
+| [RNF03] - Sistema de validação de dados (Backend) | Filipe Silva Souza Marcelino | até 30/07/2026 | --- |
 | [RNF03] - Sistema de validação de dados (Frontend) | Demilly Lohany Gonçalves de Medeiros | até 30/07/2026 | --- |
-| [RNF01] - Segurança de autenticação (hash de senha, proteção de dados) | Filipe Silva Souza Marcelino | até 05/08/2026 | Em andamento |
-| [RF06] - Backend de cadastrar tarefas | Demilly Lohany Gonçalves de Medeiros | até 20/08/2026 | --- |
+| [RNF01] - Implementação de hash de senha | Filipe Silva Souza Marcelino | até 05/08/2026 | Concluído |
+| [RF06] - Backend de cadastrar tarefas | Demilly Lohany Gonçalves de Medeiros | até 20/08/2026 | Concluído |
 | [RF06] - Página de cadastrar tarefas (Frontend) | Demilly Lohany Gonçalves de Medeiros | até 30/08/2026 | --- |
-| [RF06] - Backend de editar tarefas | Filipe Silva Souza Marcelino | até 10/09/2026 | --- |
+| [RF06] - Backend de editar tarefas | Camila Thaís Silva Medeiros | até 10/09/2026 | --- |
 | [RF06] - Página de editar tarefas (Frontend) | Camila Thaís Silva Medeiros | até 20/09/2026 | --- |
-| [RF06] - Funcionalidade de deletar tarefas | Demilly Lohany Gonçalves de Medeiros | até 25/09/2026 | --- |
+| [RF06] - Funcionalidade de deletar tarefas | Demilly Lohany Gonçalves de Medeiros | até 25/09/2026 | Concluído |
 | [RF07] - Implementação de status das tarefas (Backend) | Camila Thaís Silva Medeiros | até 25/09/2026 | --- |
 | [RF07] - Implementação de status das tarefas (Frontend) | Camila Thaís Silva Medeiros | até 30/09/2026 | --- |
 | [RF08] - Implementação de priorização de tarefas (Backend) | Demilly Lohany Gonçalves de Medeiros | até 05/10/2026 | --- |
