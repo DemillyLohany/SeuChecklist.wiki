@@ -7,7 +7,6 @@
 | [RF02] - Backend de login | Filipe Silva Souza Marcelino | até 05/06/2026 | Concluído |
 | [RF02] - Página de login (Frontend com NextJS)| Demilly Lohany Gonçalves de Medeiros | até 25/06/2026 | Concluído |
 | [RF03] - Implementação de logout | Camila Thaís Silva Medeiros | até 30/06/2026 | --- |
-| [RF11] - Implementação de delete do usuário | Demilly Lohany Gonçalves de Medeiros | até 30/06/2026 | ---no sei--- |
 | [RF04] - Backend do perfil de usuário | Camila Thaís Silva Medeiros | até 10/07/2026 | Concluído |
 | [RF04] - Página do perfil do usuário (Frontend) | Camila Thaís Silva Medeiros | até 20/07/2026 | --- |
 | [RNF03] - Sistema de validação de dados (Backend) | Filipe Silva Souza Marcelino | até 30/07/2026 | --- |
