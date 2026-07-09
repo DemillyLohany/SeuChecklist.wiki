@@ -5,7 +5,7 @@ Fase | Tarefa | Responsável | Prazo | Status
   | [RF01] - Backend de cadastro | Camila Thaís | até 20/04/2026 | Concluído
   | [RNF01] - Hash de senha (Bcrypt) [10, 5.2] | Filipe Silva | até 20/04/2026 | Concluído
   | [RF01] - Página de cadastro (NextJS) | Demilly Lohany | até 20/05/2026 | Concluído
-  | [RF02] - Backend de login (Autenticação JWT) | até Filipe Silva | até 05/06/2026 | Concluído
+  | [RF02] - Backend de login (Autenticação JWT) | Filipe Silva | até 05/06/2026 | Concluído
   | [RF02] - Página de login (NextJS) | Demilly Lohany | até 25/06/2026 | Concluído
   | [RF03] - Logout (Remoção do token no frontend) | Demilly Lohany | até 30/06/2026 | ---
 2º Bimestre | [RF04] - Backend do perfil de usuário | Camila Thaís | até 10/07/2026 | Concluído
@@ -19,8 +19,8 @@ Fase | Tarefa | Responsável | Prazo | Status
 3º Bimestre | [RNF03] - Validação de dados (Backend/Pydantic) | Filipe Silva | até 20/08/2026 | ---
 (Implementação) | [RNF03] - Validação e erros (Frontend) | Demilly Lohany | até 20/08/2026 | Em andamento
   | [RF06] - Backend de cadastrar tarefas | Demilly Lohany | até 25/08/2026 | Concluído
-  | [RF06] - Página de cadastrar tarefas | Demilly Lohany | 05/09/2026 | ---
-  | [RF06] - Backend de editar tarefas | Camila Thaís | 15/09/2026 | ---
+  | [RF06] - Página de cadastrar tarefas | Demilly Lohany | até 05/09/2026 | ---
+  | [RF06] - Backend de editar tarefas | Camila Thaís | até 15/09/2026 | ---
   | [RF06] - Página de editar tarefas | Camila Thaís | até 20/09/2026 | ---
   | [RF06] - Funcionalidade de deletar tarefas | Demilly Lohany | até 25/09/2026 | Concluído
   | [RF07] - Status automático de tarefas (Backend) | Camila Thaís | até 30/09/2026 | ---
