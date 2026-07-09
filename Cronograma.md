@@ -6,7 +6,7 @@
 | [RF01] - Página de cadastro (Frontend com NextJS) | Demilly Lohany Gonçalves de Medeiros | até 20/05/2026 | Concluído |
 | [RF02] - Backend de login | Filipe Silva Souza Marcelino | até 05/06/2026 | Concluído |
 | [RF02] - Página de login (Frontend com NextJS)| Demilly Lohany Gonçalves de Medeiros | até 25/06/2026 | Concluído |
-| [RF03] - Implementação de logout | Camila Thaís Silva Medeiros | até 30/06/2026 | --- |
+| [RF03] - Implementação de logout (cumprido no frontend ao remover o token do navegador) | Camila Thaís Silva Medeiros | até 30/06/2026 | --- |
 | [RF04] - Backend do perfil de usuário | Camila Thaís Silva Medeiros | até 10/07/2026 | Concluído |
 | Estudar sobre a arquitetura de 4 camadas | Grupo | até 15/07/2026 | --- |
 | Implementar arquitetura de 4 camadas | Demilly Lohany Gonçalves de Medeiros | até 20/07/2026 | --- |
