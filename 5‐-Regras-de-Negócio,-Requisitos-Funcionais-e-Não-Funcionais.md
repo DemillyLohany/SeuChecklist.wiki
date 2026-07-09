@@ -41,4 +41,6 @@ Segurança
 
 Usabilidade
 
-[RNF04] O sistema deve permitir que o usuário execute as principais funcionalidades (cadastro, login e gerenciamento de tarefas) sem necessidade de instruções externas.
+[RNF04] O sistema deve permitir que o usuário navegue por suas páginas a partir de um menu e rodapé.
+
+[RNF05] O sistema deve permitir que o usuário execute as principais funcionalidades (cadastro, login e gerenciamento de tarefas) sem necessidade de instruções externas.
