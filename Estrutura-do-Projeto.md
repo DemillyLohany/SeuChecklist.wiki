@@ -6,11 +6,11 @@
 │   ├── app  
 │   │   ├── cadastro  
 │   │   ├── components  
-│   │   ├── globals.css
-│   │   ├── layout.js
-│   │   ├── login
-│   │   ├── perfil
-│   │   └── tarefas
+│   │   ├── globals.css  
+│   │   ├── layout.js  
+│   │   ├── login  
+│   │   ├── perfil  
+│   │   └── tarefas  
 │   ├── CLAUDE.md
 │   ├── eslint.config.mjs
 │   ├── next.config.ts
