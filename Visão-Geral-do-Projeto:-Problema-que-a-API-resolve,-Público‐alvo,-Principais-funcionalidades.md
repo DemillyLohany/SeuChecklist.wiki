@@ -1,2 +1,2 @@
-O seuchecklist é um projeto que visa auxiliar estudantes no gerenciamento das tarefas acadêmicas com organização e acompanhamento, melhorando a organização e produtividade. Há uma grande quantidade de aplicações que buscam essa função, porém bla
+O seuchecklist é um projeto que visa auxiliar estudantes de 16 a 25 anos no gerenciamento das tarefas acadêmicas com organização e acompanhamento, melhorando a organização e produtividade. Há uma grande quantidade de aplicações que buscam essa função, porém há um excesso de configurações que desviam a atenção. O SeuChecklist permite foco total nos estudos através da sua simplicidade e foco nas suas funções de organização de tarefas, priorização, cronômetro pomodoro e análise de desempenho.
 
