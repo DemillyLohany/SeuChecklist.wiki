@@ -1,7 +1,7 @@
 ## 5.1 - Convenções, termos e abreviações 
 A correta interpretação deste documento exige o conhecimento de algumas convenções e termos específicos, que são descritos a seguir. 
 
-.1 Identificação dos Requisitos  
+5.1.1 Identificação dos Requisitos  
 
 Por convenção, os requisitos funcionais são identificados de acordo com o esquema abaixo: [RF<<número do requisito>>] 
 
@@ -15,21 +15,24 @@ E os requisitos não funcionais: [RNF<<número do requisito>>]
 
 [RF03] O sistema deve permitir que o usuário autenticado realize logout.
 
-[RF04] O sistema deve permitir que o usuário edite suas informações pessoais, como nome.
+[RF04] O sistema deve permitir que o usuário altere suas informações pessoais cadastradas.
 
 [RF05] O sistema deve permitir que o usuário visualize suas tarefas cadastradas.
 
-[RF06] O sistema deve permitir que o usuário realize a manutenção de tarefas, incluindo criar, editar e excluir tarefas.
+[RF06] O sistema deve permitir que o usuário crie, edite e exclua tarefas contendo título, descrição e prazo.
 
-[RF07] O sistema deve definir automaticamente o status das tarefas como pendente, concluída ou atrasada, com base na data prevista para conclusão (prazo), na data atual e na existência de data de conclusão.
+[RF07] O sistema deve definir automaticamente o status da tarefa como:
+A fazer: quando a tarefa não possuir data de conclusão e o prazo ainda não tiver expirado;
+Concluída: quando houver data de conclusão;
+Atrasada: quando não houver data de conclusão e o prazo tiver expirado;
 
-[RF08] O sistema deve exibir as tarefas do usuário priorizando aquelas com maior urgência, com base na proximidade da data prevista.
+[RF08] O sistema deve exibir as tarefas do usuário priorizando aquelas com maior urgência, ordenando-as pelo prazo mais próximo da data atual.
 
-[RF09] O sistema deve disponibilizar um temporizador baseado no método Pomodoro, permitindo ao usuário iniciar e parar o tempo de foco.
+[RF09] O sistema deve disponibilizar um temporizador baseado no método Pomodoro, permitindo iniciar, pausar, reiniciar e encerrar sessões de foco.
 
-[RF10] O sistema deve exibir um relatório semanal contendo a quantidade de tarefas concluídas e não concluídas no período, além de um gráfico com o cumprimento das tarefas dentro do prazo.
+[RF10] O sistema deve exibir um relatório sobre os últimos 7 dias contendo a quantidade de tarefas concluídas e não concluídas no período, além de um gráfico com o cumprimento das tarefas dentro do prazo.
 
-## 5.2 - Requisitos não funcionais
+## 5.3 - Requisitos não funcionais
 
 Segurança
 
@@ -43,4 +46,4 @@ Usabilidade
 
 [RNF04] O sistema deve permitir que o usuário execute as principais funcionalidades (cadastro, login e gerenciamento de tarefas) sem necessidade de instruções externas.
 
-[RNF05] O sistema deve permitir que o usuário navegue por suas páginas a partir de um menu e rodapé.
+[RNF05] O sistema deve disponibilizar mecanismos de navegação consistentes em todas as páginas.
