@@ -12,8 +12,6 @@ PUT | /tarefas/{id} | Atualiza os dados da tarefa determinada pelo usuário aute
 DELETE | /tarefas/{id} | Exclui a tarefa determinada pelo usuário autenticado| ------
 
 
-Link dos requisitos: https://github.com/DemillyLohany/SeuChecklist/wiki/5%E2%80%90-Regras-de-Neg%C3%B3cio,-Requisitos-Funcionais-e-N%C3%A3o-Funcionais
-
 # Segue o PDF da tabela da definição dos endpoints:
 
 [Definição dos Endpoints - Página1.pdf](https://github.com/user-attachments/files/30135130/Definicao.dos.Endpoints.-.Pagina1.pdf)
