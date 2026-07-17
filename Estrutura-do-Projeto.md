@@ -1,5 +1,3 @@
-
-***
 │   └── rotas
 │       ├── tarefas.py
 │       └── usuarios.py
