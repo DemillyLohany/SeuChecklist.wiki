@@ -19,4 +19,5 @@ O sistema consiste em uma aplicação web para gerenciamento de tarefas e produt
 - Temporizador Pomodoro para foco nas atividades
 - Relatório semanal de desempenho do usuário
 
-## Protótipos de Tela (Canva): https://canva.link/d6v9c4fnlioel1y
+## Protótipos de Tela (Canva): 
+https://canva.link/d6v9c4fnlioel1y
