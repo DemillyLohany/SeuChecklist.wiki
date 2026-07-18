@@ -20,4 +20,4 @@ O sistema consiste em uma aplicação web para gerenciamento de tarefas e produt
 - Relatório semanal de desempenho do usuário
 
 ## Protótipos de Tela (Canva): 
-https://canva.link/d6v9c4fnlioel1y
+- link: https://canva.link/d6v9c4fnlioel1y
