@@ -7,10 +7,10 @@ Fase | Tarefa | Responsável | Prazo | Status
   | [RF01] - Página de cadastro (NextJS) | Demilly Lohany | até 20/05/2026 | Concluído
   | [RF02] - Backend de login (Autenticação JWT) | Filipe Silva | até 05/06/2026 | Concluído
   | [RF02] - Página de login (NextJS) | Demilly Lohany | até 25/06/2026 | Concluído
-  | [RF03] - Logout (Remoção do token no frontend) | Camila Thaís | até 30/06/2026 | ---
+  | [RF03] - Logout (Remoção do token no frontend) | Camila Thaís | até 30/06/2026 | Em andamento
 2º Bimestre | [RF04] - Backend do perfil de usuário | Camila Thaís | até 10/07/2026 | Concluído
-(Implementação) | Estudo da arquitetura de 4 camadas [10, 4.4] | Grupo | até 15/07/2026 | ---
-  | [RNF05] - Menu e Rodapé funcionais | Filipe Silva | até 18/07/2026 | ---
+(Implementação) | Estudo da arquitetura de 4 camadas [10, 4.4] | Grupo | até 15/07/2026 | Em andamento
+  | [RNF05] - Menu e Rodapé funcionais | Filipe Silva | até 18/07/2026 | Em andamento
   | Implementar arquitetura de 4 camadas | Demilly Lohany | até 22/07/2026 | ---
   | Substituir o banco SQLite para MySQL [10, 5.2] | Camila Thaís | até 25/07/2026 | ---
   | Configuração Docker (IaC - Obrigatório) | Grupo | até 05/08/2026 | ---
