@@ -31,4 +31,38 @@ Fase | Tarefa | Responsável | Prazo | Status
 4º Bimestre | Testes finais e usabilidade | Grupo | até 05/12/2026 | ---
 (Deploy) | Deploy da aplicação e Documentação Final | Grupo | até 10/12/2026 | ---
 
+## Cronograma versão 1.2
+
+Fase | Tarefa | Responsável | Prazo | Status
+1º Bimestre | Definição de ferramentas e tecnologias | Grupo | até 31/03/2026 | Concluído
+| Protótipos de Telas (Canva) | Demilly Lohany | até 15/04/2026 | Concluído
+| [RF01] - Backend de cadastro | Camila Thaís | até 20/04/2026 | Concluído
+| [RNF01] - Hash de senha (Bcrypt) [10, 5.2] | Filipe Silva | até 20/04/2026 | Concluído
+| [RF01] - Frontend de cadastro (NextJS) | Demilly Lohany | até 20/05/2026 | Concluído
+| [RF02] - Backend de login (Autenticação JWT) | Filipe Silva | até 05/06/2026 | Concluído
+| [RF02] - Frontend de login (NextJS) | Demilly Lohany | até 25/06/2026 | Concluído
+| [RF03] - Logout (Remoção do token no frontend) | Camila Thaís | até 30/06/2026 | Concluído
+2º Bimestre (Implementação) | Substituir o banco SQLite para MySQL [10, 5.2] | Camila Thaís | até 20/08/2026 | Em andamento
+| Estudo e Implementação da arquitetura de 4 camadas [10, 4.4] | Grupo / Demilly | até 25/08/2026 | Em andamento
+| [RNF05] - Menu e Rodapé funcionais | Filipe Silva | até 28/08/2026 | Em andamento
+| [RF04] - Backend do perfil de usuário | Camila Thaís | até 30/08/2026 | Concluído
+| [RF04] - Frontend do perfil | Camila Thaís | até 02/09/2026 | ---
+3º Bimestre (Implementação) | [RNF03] - Validação de dados (Backend/Pydantic) | Filipe Silva | até 05/09/2026 | ---
+| [RNF03] - Validação e erros (Frontend) | Demilly Lohany | até 05/09/2026 | Em andamento
+| [RF06] - Backend de cadastrar tarefas | Demilly Lohany | até 10/09/2026 | Concluído
+| [RF06] - Frontend de cadastrar tarefas | Demilly Lohany | até 15/09/2026 | ---
+| [RF06] - Backend de editar tarefas | Camila Thaís | até 20/09/2026 | ---
+| [RF06] - Frontend de editar tarefas | Camila Thaís | até 25/09/2026 | ---
+| [RF06] - Funcionalidade de deletar tarefas | Demilly Lohany | até 30/09/2026 | Concluído
+| [RF07] - Status automático de tarefas (Backend) | Camila Thaís | até 05/10/2026 | ---
+| [RF08] - Priorização de tarefas (Backend) | Demilly Lohany | até 10/10/2026 | ---
+| [RF05] - Backend de Checklist | Filipe Silva | até 15/10/2026 | ---
+| [RF05] - Frontend de Checklist | Filipe Silva | até 18/10/2026 | ---
+| [RF09] - Método Pomodoro (Backend/Frontend) | Camila/Filipe | até 25/10/2026 | ---
+| [RF10] - Relatórios e Gráficos (JSON) [10, 4.8] | Demilly Lohany | até 31/10/2026 | ---
+4º Bimestre (Deploy e Infra) | Configuração Docker (IaC - Obrigatório) | Grupo | até 05/11/2026 | ---
+| Pipeline CI/CD (Obrigatório) | Filipe Silva | até 10/11/2026 | ---
+| Testes finais e usabilidade | Grupo | até 15/11/2026 | ---
+| Deploy da aplicação e Documentação Final | Grupo | até 20/11/2026 | ---
+
 Link dos requisitos: https://github.com/DemillyLohany/SeuChecklist/wiki/5%E2%80%90-Regras-de-Neg%C3%B3cio,-Requisitos-Funcionais-e-N%C3%A3o-Funcionais
