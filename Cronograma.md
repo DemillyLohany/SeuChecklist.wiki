@@ -34,6 +34,7 @@ Fase | Tarefa | Responsável | Prazo | Status
 ## Cronograma versão 1.2
 
 Fase | Tarefa | Responsável | Prazo | Status
+-- | -- | -- | -- | --
 1º Bimestre | Definição de ferramentas e tecnologias | Grupo | até 31/03/2026 | Concluído
 | Protótipos de Telas (Canva) | Demilly Lohany | até 15/04/2026 | Concluído
 | [RF01] - Backend de cadastro | Camila Thaís | até 20/04/2026 | Concluído
