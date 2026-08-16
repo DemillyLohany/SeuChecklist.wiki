@@ -44,7 +44,7 @@ FFase | Tarefa | Responsável | Prazo | Status
 1º Bimestre | [RF02] - Frontend de login (NextJS) | Demilly Lohany | até 25/06/2026 | Concluído
 1º Bimestre | [RF03] - Logout (Remoção do token no frontend) | Camila Thaís | até 30/06/2026 | Concluído
 2º Bimestre (Implementação) | Substituir o banco SQLite para MySQL [10, 5.2] | Camila Thaís | até 20/08/2026 | Em andamento
-2º Bimestre (Implementação) | Estudo e Implementação da arquitetura de 4 camadas [10, 4.4] | Grupo / Demilly | até 25/08/2026 | Em andamento
+2º Bimestre (Implementação) | Estudo e Implementação da arquitetura de 4 camadas [10, 4.4] | Grupo / Demilly | até 25/08/2026 | Concluído
 2º Bimestre (Implementação) | [RNF05] - Menu e Rodapé funcionais | Filipe Silva | até 28/08/2026 | Em andamento
 2º Bimestre (Implementação) | [RF04] - Backend do perfil de usuário | Camila Thaís | até 30/08/2026 | Concluído
 2º Bimestre (Implementação) | [RF04] - Frontend do perfil | Camila Thaís | até 02/09/2026 | ---
