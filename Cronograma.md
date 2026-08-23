@@ -4,7 +4,7 @@ FFase | Tarefa | Responsável | Prazo | Status
 -- | -- | -- | -- | --
 1º Bimestre | Definição de ferramentas e tecnologias | Grupo | até 31/03/2026 | Concluído
 1º Bimestre | Protótipos de Telas (Canva) | Demilly Lohany | até 15/04/2026 | Concluído
-1º Bimestre | [RF01] - Backend de cadastro | Camila Thaís | até 20/04/2026 | Concluído
+1º Bimestre | [RF01] - Backend de cadastro | Camila Thaís | até 20/04/2026 | Em andamento
 1º Bimestre | [RNF01] - Hash de senha (Bcrypt) [10, 5.2] | Filipe Silva | até 20/04/2026 | Concluído
 1º Bimestre | [RF01] - Frontend de cadastro (NextJS) | Demilly Lohany | até 20/05/2026 | Concluído
 1º Bimestre | [RF02] - Backend de login (Autenticação JWT) | Filipe Silva | até 05/06/2026 | Concluído
