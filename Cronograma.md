@@ -14,7 +14,7 @@ FFase | Tarefa | Responsável | Prazo | Status
 2º Bimestre (Implementação) | Estudo e Implementação da arquitetura de 4 camadas [10, 4.4] | Demilly Lohany | até 23/08/2026 | Concluído
 2º Bimestre (Implementação) | [RNF05] - Menu e Rodapé funcionais em todas as páginas | Filipe Silva | até 23/08/2026 | Concluído
 2º Bimestre (Implementação) | [RF04] - Backend do perfil de usuário | Camila Thaís | até 30/08/2026 | Concluído
-2º Bimestre (Implementação) | [RF04] - Frontend do perfil | Camila Thaís | até 02/09/2026 | ---
+2º Bimestre (Implementação) | [RF04] - Frontend do perfil | Camila Thaís | até 02/09/2026 | Em atraso
 3º Bimestre (Implementação) | [RNF03] - Validação de dados (Backend/Pydantic) | Filipe Silva | até 05/09/2026 | Em andamento
 3º Bimestre (Implementação) | [RNF03] - Validação e erros (Frontend) | Demilly Lohany | até 05/09/2026 | Em andamento
 3º Bimestre (Implementação) | [RF06] - Backend de cadastrar tarefas | Demilly Lohany | até 10/09/2026 | Concluído
