@@ -19,7 +19,7 @@ FFase | Tarefa | Responsável | Prazo | Status
 3º Bimestre (Implementação) | [RNF03] - Validação e erros da página do perfil (Frontend) | Demilly Lohany | até 05/09/2026 | Em andamento
 3º Bimestre (Implementação) | [RF06] - Backend de cadastrar tarefas | Demilly Lohany | até 10/09/2026 | Concluído
 3º Bimestre (Implementação) | [RF06] - Frontend de cadastrar tarefas | Demilly Lohany | até 15/09/2026 | ---
-3º Bimestre (Implementação) | [RF06] - Backend de editar tarefas | Camila Thaís | até 20/09/2026 | ---
+3º Bimestre (Implementação) | [RF06] - Backend de editar tarefas | Camila Thaís | até 20/09/2026 | Em andamento
 3º Bimestre (Implementação) | [RF06] - Frontend de editar tarefas | Camila Thaís | até 25/09/2026 | ---
 3º Bimestre (Implementação) | [RF06] - Funcionalidade de deletar tarefas | Demilly Lohany | até 30/09/2026 | Concluído
 3º Bimestre (Implementação) | [RF07] - Status automático de tarefas (Backend) | Camila Thaís | até 05/10/2026 | ---
