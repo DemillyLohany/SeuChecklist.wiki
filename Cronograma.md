@@ -25,7 +25,7 @@ FFase | Tarefa | Responsável | Prazo | Status
 3º Bimestre (Implementação) | [RF07] - Status automático de tarefas (Backend) | Camila Thaís | até 05/10/2026 | ---
 3º Bimestre (Implementação) | [RF08] - Priorização de tarefas (Backend) | Demilly Lohany | até 10/10/2026 | ---
 3º Bimestre (Implementação) | [RF05] - Backend de Checklist | Filipe Silva | até 15/10/2026 | ---
-3º Bimestre (Implementação) | [RF05] - Frontend de Checklist | Filipe Silva | até 18/10/2026 | ---
+3º Bimestre (Implementação) | [RF05] - Frontend de Checklist | Demilly Lohany | até 18/10/2026 | ---
 3º Bimestre (Implementação) | [RF09] - Método Pomodoro (Backend/Frontend) | Camila/Filipe | até 25/10/2026 | ---
 3º Bimestre (Implementação) | [RF10] - Relatórios e Gráficos (JSON) [10, 4.8] | Demilly Lohany | até 31/10/2026 | ---
 4º Bimestre (Deploy) | Configuração Docker (IaC - Obrigatório) | Grupo | até 05/11/2026 | ---
