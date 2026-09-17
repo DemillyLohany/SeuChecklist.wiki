@@ -9,7 +9,7 @@ O sistema consiste em uma aplicação web para gerenciamento de tarefas e produt
 - Frontend: Next.js
 - Backend: FastAPI (Python)
 - ORM(Mapeamento Objeto-Relacional): SQLModel
-- Banco de Dados: SQLite
+- Banco de Dados: MySQL
 
 ## Funcionalidades Principais
 - Cadastro e autenticação de usuários
