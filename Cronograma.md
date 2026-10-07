@@ -24,12 +24,12 @@ Fase | Tarefa | Responsável | Prazo | Status
 3º Bimestre (Implementação) | [RF06] - Funcionalidade de deletar tarefas | Demilly Lohany | até 30/09/2026 | Concluído
 3º Bimestre (Implementação) | [RF07] - Status automático de tarefas (Backend) | Filipe Silva | até 05/10/2026 | Em atraso
 3º Bimestre (Implementação) | [RF08] - Priorização de tarefas (Backend) | Filipe Silva | até 10/10/2026 | ---
-3º Bimestre (Implementação) | [RF05] - Backend de Checklist | Demilly Lohany | até 15/10/2026 | Em andamento
-3º Bimestre (Implementação) | [RF05] - Frontend de Checklist | Demilly Lohany | até 18/10/2026 | Em andamento
+3º Bimestre (Implementação) | [RF05] - Backend da página de Tarefas | Demilly Lohany | até 15/10/2026 | Em andamento
+3º Bimestre (Implementação) | [RF05] - Frontend da página de Tarefas | Demilly Lohany | até 18/10/2026 | Em andamento
 3º Bimestre (Implementação) | [RF09] - Método Pomodoro (Backend/Frontend) | Demilly Lohany | até 25/10/2026 | ---
-3º Bimestre (Implementação) | [RF10] - Relatórios e Gráficos (JSON) [10, 4.8] | Demilly Lohany | até 31/10/2026 | ---
-4º Bimestre (Deploy) | Configuração Docker (IaC - Obrigatório) | Grupo | até 05/11/2026 | ---
-4º Bimestre (Deploy) | Pipeline CI/CD (Obrigatório) | Filipe Silva | até 10/11/2026 | ---
+3º Bimestre (Implementação) | [RF10] - Página de Relatórios e Gráficos (JSON) | Demilly Lohany | até 31/10/2026 | ---
+4º Bimestre (Deploy) | Configuração Docker (IaC - Obrigatório) | Filipe Silva | até 05/11/2026 | ---
+4º Bimestre (Deploy) | Pipeline CI/CD (Obrigatório) | Grupo | até 10/11/2026 | ---
 4º Bimestre (Deploy) | Testes finais e usabilidade | Grupo | até 15/11/2026 | ---
 4º Bimestre (Deploy) | Deploy da aplicação e Documentação Final | Grupo | até 20/11/2026 | ---
 
