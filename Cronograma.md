@@ -27,7 +27,7 @@ Fase | Tarefa | Responsável | Prazo | Status
 3º Bimestre (Implementação) | [RF05] - Backend da página de Tarefas | Demilly Lohany | até 15/10/2026 | Em andamento
 3º Bimestre (Implementação) | [RF05] - Frontend da página de Tarefas | Demilly Lohany | até 18/10/2026 | Em andamento
 3º Bimestre (Implementação) | [RF09] - Método Pomodoro (Backend/Frontend) | Demilly Lohany | até 25/10/2026 | ---
-3º Bimestre (Implementação) | [RF10] - Página de Relatórios e Gráficos (JSON) | Camila Thaís | até 31/10/2026 | ---
+3º Bimestre (Implementação) | [RF10] - Página de Relatórios e Gráficos (JSON) | Camila Thaís e Filipe Silva | até 31/10/2026 | ---
 4º Bimestre (Deploy) | Configuração Docker (IaC - Obrigatório) | Filipe Silva | até 05/11/2026 | ---
 4º Bimestre (Deploy) | Pipeline CI/CD (Obrigatório) | Grupo | até 10/11/2026 | ---
 4º Bimestre (Deploy) | Testes finais e usabilidade | Grupo | até 15/11/2026 | ---
