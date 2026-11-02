@@ -23,7 +23,7 @@ Fase | Tarefa | Responsável | Prazo | Status
 3º Bimestre (Implementação) | [RF06] - Frontend de editar tarefas | Camila Thaís | até 25/09/2026 | Em atraso
 3º Bimestre (Implementação) | [RF06] - Funcionalidade de deletar tarefas | Demilly Lohany | até 30/09/2026 | Concluído
 3º Bimestre (Implementação) | [RF07] - Status automático de tarefas (Backend) | Filipe Silva | até 05/10/2026 | Em andamento
-3º Bimestre (Implementação) | [RF08] - Priorização de tarefas (Backend) | Filipe Silva | até 10/10/2026 | Em atraso
+3º Bimestre (Implementação) | [RF08] - Priorização de tarefas | Demilly Lohany | até 10/10/2026 | Em andamento
 3º Bimestre (Implementação) | [RF05] - Backend da página de Tarefas | Demilly Lohany | até 15/10/2026 | Em andamento
 3º Bimestre (Implementação) | [RF05] - Frontend da página de Tarefas | Demilly Lohany | até 18/10/2026 | Em andamento
 3º Bimestre (Implementação) | [RF09] - Método Pomodoro (Backend/Frontend) | Demilly Lohany | até 25/10/2026 | ---
