@@ -14,18 +14,18 @@ Fase | Tarefa | Responsável | Prazo | Status
 2º Bimestre (Implementação) | Estudo e Implementação da arquitetura de 4 camadas [10, 4.4] | Demilly Lohany | até 23/08/2026 | Concluído
 2º Bimestre (Implementação) | [RNF05] - Menu e Rodapé funcionais em todas as páginas | Filipe Silva | até 23/08/2026 | Concluído
 2º Bimestre (Implementação) | [RF04] - Backend do perfil de usuário | Camila Thaís | até 30/08/2026 | Concluído
-2º Bimestre (Implementação) | [RF04] - Frontend do perfil | Camila Thaís | até 02/09/2026 | Em andamento
+2º Bimestre (Implementação) | [RF04] - Frontend do perfil | Camila Thaís | até 02/09/2026 | Concluído
 3º Bimestre (Implementação) | [RNF03] - Validação de dados da página do perfil(Backend/Pydantic) | Filipe Silva | até 05/09/2026 | Concluído
 3º Bimestre (Implementação) | [RNF03] - Validação e erros da página do perfil (Frontend) | Demilly Lohany | até 05/09/2026 | Concluído
 3º Bimestre (Implementação) | [RF06] - Backend de cadastrar tarefas | Demilly Lohany | até 10/09/2026 | Concluído
 3º Bimestre (Implementação) | [RF06] - Frontend de cadastrar tarefas | Demilly Lohany | até 15/09/2026 | Concluído
 3º Bimestre (Implementação) | [RF06] - Backend de editar tarefas | Camila Thaís | até 20/09/2026 | Concluído
-3º Bimestre (Implementação) | [RF06] - Frontend de editar tarefas | Camila Thaís | até 25/09/2026 | Em atraso
+3º Bimestre (Implementação) | [RF06] - Frontend de editar tarefas | Camila Thaís | até 25/09/2026 | Concluído
 3º Bimestre (Implementação) | [RF06] - Funcionalidade de deletar tarefas | Demilly Lohany | até 30/09/2026 | Concluído
-3º Bimestre (Implementação) | [RF07] - Status automático de tarefas (Backend) | Filipe Silva | até 05/10/2026 | Em andamento
-3º Bimestre (Implementação) | [RF08] - Priorização de tarefas | Demilly Lohany | até 10/10/2026 | Em andamento
-3º Bimestre (Implementação) | [RF05] - Backend da página de Tarefas | Demilly Lohany | até 15/10/2026 | Em andamento
-3º Bimestre (Implementação) | [RF05] - Frontend da página de Tarefas | Demilly Lohany | até 18/10/2026 | Em andamento
+3º Bimestre (Implementação) | [RF07] - Status automático de tarefas (Backend) | Filipe Silva | até 05/10/2026 | Concluído
+3º Bimestre (Implementação) | [RF08] - Priorização de tarefas | Demilly Lohany | até 10/10/2026 | Concluído
+3º Bimestre (Implementação) | [RF05] - Backend da página de Tarefas | Demilly Lohany | até 15/10/2026 | Concluído
+3º Bimestre (Implementação) | [RF05] - Frontend da página de Tarefas | Demilly Lohany | até 18/10/2026 | Concluído
 3º Bimestre (Implementação) | [RF09] - Método Pomodoro (Backend/Frontend) | Demilly Lohany | até 25/10/2026 | Concluído
 3º Bimestre (Implementação) | [RF10] - Página de Dashboard (Relatórios e Gráficos) | Camila Thaís e Filipe Silva | até 31/10/2026 | Concluído
 4º Bimestre (Deploy) | Configuração Docker (IaC - Obrigatório) | Filipe Silva | até 05/11/2026 | Concluída
