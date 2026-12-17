@@ -29,9 +29,9 @@ Fase | Tarefa | Responsável | Prazo | Status
 3º Bimestre (Implementação) | [RF09] - Método Pomodoro (Backend/Frontend) | Demilly Lohany | até 25/10/2026 | Concluído
 3º Bimestre (Implementação) | [RF10] - Página de Dashboard (Relatórios e Gráficos) | Camila Thaís e Filipe Silva | até 31/10/2026 | Concluído
 4º Bimestre (Deploy) | Configuração Docker (IaC - Obrigatório) | Filipe Silva | até 05/11/2026 | Concluída
-4º Bimestre (Deploy) | Pipeline CI/CD (Obrigatório) | Grupo | até 10/11/2026 | ---
-4º Bimestre (Deploy) | Testes finais e usabilidade | Grupo | até 15/11/2026 | ---
-4º Bimestre (Deploy) | Deploy da aplicação e Documentação Final | Grupo | até 20/11/2026 | ---
+4º Bimestre (Deploy) | Pipeline CI/CD (Obrigatório) | Grupo | até 17/12/2026 | Concluído
+4º Bimestre (Deploy) | Testes finais e usabilidade | Grupo | até 17/12/2026 | Concluído
+4º Bimestre (Deploy) | Deploy da aplicação e Documentação Final | Grupo | até 20/11/2026 | Concluído
 
 ## Cronograma versão 1.0
 
